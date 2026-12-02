@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport"  content="width=device-width,initial-scale=1.0">
+    <title>Responsive CSSGrid</title>
+    <style>
+        .grid{
+            display: grid;
+            grid-template-coloumns: repeat(3,1fr);
+            gap: 10px;    
+        }
+        .item{
+            background: lightgray;
+            padding: 20px;
+            text-align: center;
+        }
+        @media(max-width:660px){
+            .grid{
+                grid-template-columns: 1fr;
+            
+            }
+
+        }
+    </style>
+</head>
+<body>
+    <div classs="grid">
+        <div class="item">One</div>
+        <div class="item">Two</div>
+        <div class="item">Three</div>
+    </div>
+</body>
+</html>
